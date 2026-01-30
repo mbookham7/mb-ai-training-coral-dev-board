@@ -1,15 +1,7 @@
 # Training an AI Model for a Coral Dev Board
 
 ```bash
-scp -i /path/to/mykey.pem -r . ubuntu@<PUBLIC_IP>:/home/ubuntu/heron_classifier
-```
-
-```bash
-scp -i /Users/mike.bookham/Downloads/mbookham.pem -r . mbookham@20.123.85.244:/home/mbookham/heron_classifier
-```
-
-```bash
-ssh -i /Users/mike.bookham/Downloads/mbookham.pem mbookham@20.123.85.244
+scp -i /path/to/mykey.pem -r . <USER_NAME>@<PUBLIC_IP>:/home/ubuntu/heron_classifier
 ```
 
 
@@ -76,7 +68,7 @@ heron_int8_edgetpu.tflite
 👉 This is the file your Coral Dev Board should load.
 
 ```bash
-scp -i ~/Downloads/mbookham.pem mbookham@20.123.85.244:/home/mbookham/heron_classifier/heron_int8_edgetpu.tflite ~/Downloads/
+scp -i scp -i /path/to/mykey.pem -r . <USER_NAME>@<PUBLIC_IP>:/home/mbookham/heron_classifier/heron_int8_edgetpu.tflite ~/Downloads/
 ```
 
 
